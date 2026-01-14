@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <nav class="navbar">
+  <div class="logo">MySite</div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+    <form class="weatherForm">
+        <input type="text" class ="cityIn" id="cityInput" placeholder="Enter city">
+        <button type="submit" id="myBtn">Get Weather</button>
+    </form>
+
+    
+        <div class="card">
+    <h1 class="cityDisplay" id="cityDisplay"></h1>
+  <p class="tempDisplay" id="tempDisplay"></p>
+  <p class="humidityDisplay" id="humidityDisplay"></p>
+  <p class="descDisplay" id="descDisplay"></p>
+  <p class="weatherEmoji" id="weatherEmoji"></p>
+  <p class="errorDisplay" id="errorDisplay"></p>
+
+    </div>
+ 
+    <script src="index.js"></script>
+</body>
+</html>
