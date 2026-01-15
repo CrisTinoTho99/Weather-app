@@ -3,37 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Weather Forecast App</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
    <nav class="navbar">
-  <div class="logo">MySite</div>
-  <ul class="nav-links">
-    <li><a href="#">Home</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="#">Services</a></li>
-    <li><a href="#">Contact</a></li>
-  </ul>
-</nav>
+        <div class="logo">🌤️ WeatherApp</div>
+        <ul class="nav-links">
+            <li><a href="#" id="homeLink">Home</a></li>
+            <li><a href="#" id="forecastLink">5-Day Forecast</a></li>
+            <li><a href="#" id="mapLink">Map</a></li>
+            <li><a href="#" id="aboutLink">About</a></li>
+        </ul>
+    </nav>
 
-    <form class="weatherForm">
-        <input type="text" class ="cityIn" id="cityInput" placeholder="Enter city">
-        <button type="submit" id="myBtn">Get Weather</button>
-    </form>
+    <main class="container">
+        <form class="weatherForm" id="weatherForm">
+            <input type="text" class="cityIn" id="cityInput" 
+                   placeholder="Enter city (e.g., London, Tokyo)" 
+                   autocomplete="off">
+            <button type="submit" id="myBtn">Get Weather</button>
+        </form>
 
-    
-        <div class="card">
-    <h1 class="cityDisplay" id="cityDisplay"></h1>
-  <p class="tempDisplay" id="tempDisplay"></p>
-  <p class="humidityDisplay" id="humidityDisplay"></p>
-  <p class="descDisplay" id="descDisplay"></p>
-  <p class="weatherEmoji" id="weatherEmoji"></p>
-  <p class="weatherIcon" id="weatherIcon"></p>
-  <p class="errorDisplay" id="errorDisplay"></p>
+        <div class="card current-weather">
+            <h1 class="cityDisplay" id="cityDisplay">--</h1>
+            <div class="weather-main">
+                <p class="tempDisplay" id="tempDisplay">--°C</p>
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+            </div>
+            <p class="humidityDisplay" id="humidityDisplay">💧 Humidity: --%</p>
+            <p class="descDisplay" id="descDisplay">--</p>
+            <p class="windDisplay" id="windDisplay">💨 Wind: -- km/h</p>
+            <p class="errorDisplay" id="errorDisplay"></p>
+        </div>
 
-    </div>
-   
-    <script src="index.js"></script>
+        <!-- THÊM FORECAST SECTION -->
+        <div class="forecast-section" id="forecastSection">
+            <h2 class="forecast-title">📅 5-Day Forecast</h2>
+            <div class="forecast-container" id="forecastContainer">
+                <!-- Forecast cards sẽ được thêm bằng JavaScript -->
+                <div class="forecast-placeholder">
+                    <p>Search for a city to see the forecast</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="result.js"></script>
 </body>
 </html>
