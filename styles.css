@@ -25,11 +25,33 @@ button[type="submit"]{
     background-color: hsl(122, 39%, 50%);
     color: white;
     border: none;
-    border-radius: 5px;
+    border-radius: 60px;
     cursor: pointer;
+    
+  &:active {
+    box-shadow: 0 1px 1px 0 rgba(0,0,0,0.1);
+    transform: translate3d(0, 1px, 0);
+  }
 }
+
 button[type="submit"]:hover{
     background-color: hsl(122, 39%, 40%);
+    color: white;
+  
+  background-color: #77b11c;
+  background-repeat: no-repeat;
+   &:hover {
+    background: darken(#C06C84,10%);
+    box-shadow: 0 4px 17px rgba(0,0,0,0.2);
+    transform: translate3d(0, -2px, 0);
+  }
+  
+  &:focus {
+    animation: bubbles 1s forwards ease-out;
+   
+    background-color: #77b11c;
+    background-repeat: no-repeat;
+}
 }
 .card{
    background: linear-gradient(to bottom right, rgb(0, 238, 255), rgb(87, 21, 32));
